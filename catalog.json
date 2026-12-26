@@ -1,0 +1,701 @@
+{
+  "schema": "cai-catalog/1",
+  "version": 1798299588,
+  "generated_at": "2026-12-26T15:39:48.816Z",
+  "expires_at": "2027-01-02T15:39:48.816Z",
+  "policy": {
+    "zero_payment": true,
+    "never_auto_enable_candidate": true,
+    "hard_gates_win": true,
+    "default_no_signup_first": true
+  },
+  "entries": [
+    {
+      "id": "ai-horde-anonymous",
+      "name": "AI Horde anonymous",
+      "kind": "llm",
+      "signup": "none",
+      "card": false,
+      "cost_class": "FREE",
+      "data_class": "public-filtered",
+      "limits": "anonymous key, low priority queue",
+      "status": "enabled",
+      "source_count": 0,
+      "sources": [],
+      "score": 100,
+      "reason_vi": "Đã kiểm chứng chính thức và chạy thật chi phí 0; dùng ngay không đăng ký."
+    },
+    {
+      "id": "edge-tts",
+      "name": "Edge TTS",
+      "kind": "tts",
+      "signup": "none",
+      "card": false,
+      "cost_class": "FREE",
+      "data_class": "public-filtered",
+      "limits": "per IP; blocked IP falls back to gTTS then local voice",
+      "status": "enabled",
+      "source_count": 0,
+      "sources": [],
+      "score": 100,
+      "reason_vi": "Đã kiểm chứng chính thức và chạy thật chi phí 0; dùng ngay không đăng ký."
+    },
+    {
+      "id": "gtts",
+      "name": "gTTS",
+      "kind": "tts",
+      "signup": "none",
+      "card": false,
+      "cost_class": "FREE",
+      "data_class": "public-filtered",
+      "limits": "per IP",
+      "status": "enabled",
+      "source_count": 0,
+      "sources": [],
+      "score": 100,
+      "reason_vi": "Đã kiểm chứng chính thức và chạy thật chi phí 0; dùng ngay không đăng ký."
+    },
+    {
+      "id": "jina-reader",
+      "name": "Jina Reader",
+      "kind": "web-read",
+      "signup": "none",
+      "card": false,
+      "cost_class": "FREE",
+      "data_class": "public",
+      "limits": "keyless rate limit per IP",
+      "status": "enabled",
+      "source_count": 0,
+      "sources": [],
+      "score": 100,
+      "reason_vi": "Đã kiểm chứng chính thức và chạy thật chi phí 0; dùng ngay không đăng ký."
+    },
+    {
+      "id": "kilo-anonymous",
+      "name": "Kilo anonymous",
+      "kind": "llm",
+      "signup": "none",
+      "card": false,
+      "cost_class": "FREE",
+      "data_class": "public-filtered",
+      "limits": "200 req/hour/IP, only when observed cost is exactly 0",
+      "status": "enabled",
+      "source_count": 0,
+      "sources": [],
+      "score": 100,
+      "reason_vi": "Đã kiểm chứng chính thức và chạy thật chi phí 0; dùng ngay không đăng ký."
+    },
+    {
+      "id": "mymemory",
+      "name": "MyMemory",
+      "kind": "translate",
+      "signup": "none",
+      "card": false,
+      "cost_class": "FREE",
+      "data_class": "public-filtered",
+      "limits": "5000 chars/day/IP anonymous, internal cap 4000",
+      "status": "enabled",
+      "source_count": 0,
+      "sources": [],
+      "score": 100,
+      "reason_vi": "Đã kiểm chứng chính thức và chạy thật chi phí 0; dùng ngay không đăng ký."
+    },
+    {
+      "id": "open-meteo",
+      "name": "Open-Meteo",
+      "kind": "weather",
+      "signup": "none",
+      "card": false,
+      "cost_class": "FREE",
+      "data_class": "public",
+      "limits": "10000/day, internal cap 8000/day, attribution CC BY 4.0, noncommercial",
+      "status": "enabled",
+      "source_count": 0,
+      "sources": [],
+      "score": 100,
+      "reason_vi": "Đã kiểm chứng chính thức và chạy thật chi phí 0; dùng ngay không đăng ký."
+    },
+    {
+      "id": "ovh-anonymous",
+      "name": "OVHcloud anonymous",
+      "kind": "llm",
+      "signup": "none",
+      "card": false,
+      "cost_class": "FREE",
+      "data_class": "public-filtered",
+      "limits": "allowlist Qwen3.8-27B only, prompt <=950 chars, 2 req/min",
+      "status": "enabled",
+      "source_count": 0,
+      "sources": [],
+      "score": 100,
+      "reason_vi": "Đã kiểm chứng chính thức và chạy thật chi phí 0; dùng ngay không đăng ký."
+    },
+    {
+      "id": "pollinations-image",
+      "name": "Pollinations image",
+      "kind": "image",
+      "signup": "none",
+      "card": false,
+      "cost_class": "FREE",
+      "data_class": "public-filtered",
+      "limits": "keyless, per IP",
+      "status": "enabled",
+      "source_count": 0,
+      "sources": [],
+      "score": 100,
+      "reason_vi": "Đã kiểm chứng chính thức và chạy thật chi phí 0; dùng ngay không đăng ký."
+    },
+    {
+      "id": "cloudflare-workers-ai",
+      "name": "Cloudflare Workers AI",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 3,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub",
+        "mnfst"
+      ],
+      "score": 30,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "gonka-broker",
+      "name": "Gonka Broker",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 3,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub",
+        "mnfst"
+      ],
+      "score": 30,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "nvidia-nim",
+      "name": "NVIDIA NIM",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 3,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub",
+        "mnfst"
+      ],
+      "score": 30,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 3,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub",
+        "mnfst"
+      ],
+      "score": 30,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "vaaya",
+      "name": "Vaaya",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 3,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub",
+        "mnfst"
+      ],
+      "score": 30,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "axforge",
+      "name": "AxForge",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "mnfst"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "baseten",
+      "name": "Baseten",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "bytez",
+      "name": "Bytez",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "fireworks-ai",
+      "name": "Fireworks AI",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "ibm-watsonx-ai-lite-plan",
+      "name": "IBM watsonx.ai (Lite plan)",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "inpherio",
+      "name": "Inpherio",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "mnfst"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "meganova-ai",
+      "name": "MegaNova AI",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "mixlayer",
+      "name": "Mixlayer",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "moark-gitee-ai",
+      "name": "Moark (Gitee AI)",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "modelscope",
+      "name": "ModelScope",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "mnfst"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "nlp-cloud",
+      "name": "NLP Cloud",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "ovhcloud-ai-endpoints",
+      "name": "OVHcloud AI Endpoints",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm-api-hub",
+        "mnfst"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "pollinations-ai",
+      "name": "Pollinations.ai",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "regolo-ai",
+      "name": "Regolo.ai",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "requesty",
+      "name": "Requesty",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "sarvam-ai",
+      "name": "Sarvam AI",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "scaleway-generative-apis",
+      "name": "Scaleway Generative APIs",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "upstage",
+      "name": "Upstage",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "vercel-ai-gateway",
+      "name": "Vercel AI Gateway",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": null,
+      "cost_class": "UNKNOWN",
+      "data_class": "public-filtered",
+      "limits": "",
+      "status": "candidate",
+      "source_count": 2,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub"
+      ],
+      "score": 20,
+      "reason_vi": "Nhiều nguồn cùng nhắc; chờ kiểm chứng chính thức, chưa tự bật."
+    },
+    {
+      "id": "aion-labs",
+      "name": "Aion Labs",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": true,
+      "cost_class": "DENY",
+      "data_class": "none",
+      "limits": "",
+      "status": "deny",
+      "source_count": 3,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub",
+        "mnfst"
+      ],
+      "score": 0,
+      "reason_vi": "Cấm: card verification required."
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": true,
+      "cost_class": "DENY",
+      "data_class": "none",
+      "limits": "",
+      "status": "deny",
+      "source_count": 3,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub",
+        "mnfst"
+      ],
+      "score": 0,
+      "reason_vi": "Cấm: trial/eval only, not a default route."
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": true,
+      "cost_class": "DENY",
+      "data_class": "none",
+      "limits": "",
+      "status": "deny",
+      "source_count": 3,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub",
+        "mnfst"
+      ],
+      "score": 0,
+      "reason_vi": "Cấm: removed from queue by owner."
+    },
+    {
+      "id": "siliconflow",
+      "name": "SiliconFlow",
+      "kind": "llm",
+      "signup": "unknown",
+      "card": true,
+      "cost_class": "DENY",
+      "data_class": "none",
+      "limits": "",
+      "status": "deny",
+      "source_count": 3,
+      "sources": [
+        "free-llm",
+        "free-llm-api-hub",
+        "mnfst"
+      ],
+      "score": 0,
+      "reason_vi": "Cấm: phone/real-name verification hold."
+    }
+  ],
+  "sha256": "0d3c25231a9ab103230578e81ce3220feb4015c43bdf0fa08213325c3c63b943",
+  "signature": null,
+  "signature_alg": "unsigned-dev"
+}
