@@ -1,8 +1,8 @@
 {
   "schema": "cai-catalog/1",
-  "version": 1798299588,
-  "generated_at": "2026-12-26T15:39:48.816Z",
-  "expires_at": "2027-01-02T15:39:48.816Z",
+  "version": 1798331087,
+  "generated_at": "2026-12-27T00:24:47.069Z",
+  "expires_at": "2027-01-10T00:24:47.069Z",
   "policy": {
     "zero_payment": true,
     "never_auto_enable_candidate": true,
@@ -695,7 +695,8 @@
       "reason_vi": "Cấm: phone/real-name verification hold."
     }
   ],
-  "sha256": "0d3c25231a9ab103230578e81ce3220feb4015c43bdf0fa08213325c3c63b943",
-  "signature": null,
-  "signature_alg": "unsigned-dev"
+  "sha256": "61a871627c25c99910f19c8eafe20d26ca4fc53e11dc4f53d367a7ea190deb5f",
+  "signature": "I7hMrPGgs+JDA3Xx6BCPXIJnvEsHF5P0k7vbYklL8sFll/KKQC18eP1BrDTFBfT0Sj0zaTLmQU8/L0i02ykPBQ==",
+  "signature_alg": "ed25519",
+  "key_id": "cai-catalog-ededf8f334feb3af"
 }
