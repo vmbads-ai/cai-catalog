@@ -1,0 +1,6 @@
+{
+  "key_id": "cai-catalog-ededf8f334feb3af",
+  "algorithm": "ed25519",
+  "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA8XsRArr9e5DsfTJT6DwkLj8nEQR9jNhQzFIxKGgdFHw=\n-----END PUBLIC KEY-----\n",
+  "note": "CAI pins this public key in the client; the private key never leaves the owner machine."
+}
